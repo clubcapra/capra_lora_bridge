@@ -1,15 +1,15 @@
 """
-capra_lora_bridge – station node
+capra_lora_bridge - station node
 =================================
 Subscribes to /rove/to_robot/* topics, keeps the latest value of each,
 and sends a packed UDP datagram at a configurable frequency.
 
 Parameters (ROS)
 ----------------
-remote_ip       : str   – robot IP                    (default "192.168.1.2")
-remote_port     : int   – robot RX port               (default 5000)
-local_port      : int   – this node's RX port         (default 5001)
-publish_rate_hz : float – transmit frequency in Hz    (default 10.0)
+remote_ip       : str   - robot IP                    (default "192.168.1.2")
+remote_port     : int   - robot RX port               (default 5000)
+local_port      : int   - this node's RX port         (default 5001)
+publish_rate_hz : float - transmit frequency in Hz    (default 10.0)
 """
 
 import rclpy

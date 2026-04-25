@@ -9,18 +9,18 @@ Offset  Size  Field
   0      4    timestamp sec       (uint32 LE)
   4      4    timestamp nanosec   (uint32 LE)
   8      1    flags               bit0=enable, bit1=estop
-  9      2    cmd_vel linear.x    (int16 LE, scale ×1000)
- 11      2    cmd_vel angular.z   (int16 LE, scale ×1000)
- 13      2    flipper front_left  (int16 LE, scale ×1000)
- 15      2    flipper rear_left   (int16 LE, scale ×1000)
- 17      2    flipper front_right (int16 LE, scale ×1000)
- 19      2    flipper rear_right  (int16 LE, scale ×1000)
- 21      2    ovis joint_1        (int16 LE, scale ×1000)
- 23      2    ovis joint_2        (int16 LE, scale ×1000)
- 25      2    ovis joint_3        (int16 LE, scale ×1000)
- 27      2    ovis joint_4        (int16 LE, scale ×1000)
- 29      2    ovis joint_5        (int16 LE, scale ×1000)
- 31      2    ovis joint_6        (int16 LE, scale ×1000)
+  9      2    cmd_vel linear.x    (int16 LE, scale x1000)
+ 11      2    cmd_vel angular.z   (int16 LE, scale x1000)
+ 13      2    flipper front_left  (int16 LE, scale x1000)
+ 15      2    flipper rear_left   (int16 LE, scale x1000)
+ 17      2    flipper front_right (int16 LE, scale x1000)
+ 19      2    flipper rear_right  (int16 LE, scale x1000)
+ 21      2    ovis joint_1        (int16 LE, scale x1000)
+ 23      2    ovis joint_2        (int16 LE, scale x1000)
+ 25      2    ovis joint_3        (int16 LE, scale x1000)
+ 27      2    ovis joint_4        (int16 LE, scale x1000)
+ 29      2    ovis joint_5        (int16 LE, scale x1000)
+ 31      2    ovis joint_6        (int16 LE, scale x1000)
 Total: 33 bytes
 
 Robot → Station  (21 bytes)
@@ -39,7 +39,7 @@ Offset  Size  Field
   6      1    temp flipper_fr
   7      1    temp flipper_rl
   8      1    temp flipper_rr
-  9      2    ovis joint_1 pos    (int16 LE, scale ×1000, rad)
+  9      2    ovis joint_1 pos    (int16 LE, scale x1000, rad)
  11      2    ovis joint_2 pos
  13      2    ovis joint_3 pos
  15      2    ovis joint_4 pos

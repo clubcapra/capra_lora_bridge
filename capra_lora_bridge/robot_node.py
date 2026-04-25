@@ -1,5 +1,5 @@
 """
-capra_lora_bridge – robot node
+capra_lora_bridge - robot node
 ================================
 Receives packed UDP datagrams from the station and publishes to /rove/lora/*.
 Subscribes to /dynamic_joint_states and /joint_states, packs telemetry,
@@ -7,10 +7,10 @@ and sends it back to the station at a configurable frequency.
 
 Parameters (ROS)
 ----------------
-remote_ip       : str   – station IP                  (default "192.168.1.1")
-remote_port     : int   – station RX port             (default 5001)
-local_port      : int   – this node's RX port         (default 5000)
-publish_rate_hz : float – telemetry TX frequency Hz   (default 10.0)
+remote_ip       : str   - station IP                  (default "192.168.1.1")
+remote_port     : int   - station RX port             (default 5001)
+local_port      : int   - this node's RX port         (default 5000)
+publish_rate_hz : float - telemetry TX frequency Hz   (default 10.0)
 """
 
 import rclpy

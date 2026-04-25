@@ -17,10 +17,10 @@ class UdpTransport:
 
     Parameters
     ----------
-    remote_ip   : str   – destination IP
-    remote_port : int   – destination port (TX)
-    local_port  : int   – port to bind for RX
-    on_receive  : Callable[[bytes], None] – called from RX thread on each datagram
+    remote_ip   : str   - destination IP
+    remote_port : int   - destination port (TX)
+    local_port  : int   - port to bind for RX
+    on_receive  : Callable[[bytes], None] - called from RX thread on each datagram
     logger      : rclcpp-style logger (needs .info / .error / .warn)
     """
 

@@ -3,14 +3,14 @@
 
 capra_lora_bridge_station:
   ros__parameters:
-    remote_ip: "192.168.1.2"   # Robot IP
+    remote_ip: "0.0.0.0"        # Robot IP
     remote_port: 5000           # Robot listens on this port
     local_port: 5001            # Station listens on this port (robot TX target)
     publish_rate_hz: 10.0       # Hz – how often to send the packed frame
 
 capra_lora_bridge_robot:
   ros__parameters:
-    remote_ip: "192.168.1.1"   # Station IP
+    remote_ip: "0.0.0.0"        # Station IP
     remote_port: 5001           # Station listens on this port
     local_port: 5000            # Robot listens on this port (station TX target)
     publish_rate_hz: 10.0       # Hz – how often to send telemetry back
